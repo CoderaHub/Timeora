@@ -93,3 +93,7 @@ The current store artwork uses real screens from the latest app interface, prese
 Timeora stores preferences and saved places on the device. Location is optional. You can select a city manually or use the phone’s time zone. Exported backups are unencrypted, and comparison links include city labels and coordinates. Share them only with people you trust.
 
 The offline catalog contains **5,173,601 places across 248 country and territory codes**. Timeora filters, rounds, indexes, and compresses [GeoNames](https://www.geonames.org/) data under [Creative Commons Attribution 4.0](https://creativecommons.org/licenses/by/4.0/). The data license applies to the geographic data. See the [catalog notes](docs/guide.md#data-and-attribution) for coverage and limitations.
+
+## Source Code License
+
+[MIT](LICENSE) covers the original code. GeoNames data retains its [separate attribution and license](core/assets/DATA-LICENSE.txt).
